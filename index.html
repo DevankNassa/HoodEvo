@@ -1,3 +1,76 @@
-<html>
-  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="./styles.css" />
+     <script>
+        const stickers = document.querySelector('#stickers');
+        const sticker  = stickers.querySelectorAll('.sticker');
+
+        if ('ontouchstart' in window) {
+
+        stickers.classList.add('touch');
+
+        for (var i = 0; i < sticker.length; i++) {
+            sticker[i].onclick = function() {
+            for (var j =0; j < sticker.length; j++) {
+                sticker[j].classList.remove('peeled');
+            }
+            this.classList.add('peeled');
+            };
+        }
+
+        } else {
+            stickers.classList.add('hover');
+        }
+
+    </script>
+
+</head>
+
+<body id="stickers">
+    
+    <h1>
+        <img src="./ignoredFiles/heading.png" alt="">
+    </h1>
+    <img class="hoodie" src="./ignoredFiles/blackHoodieTransBG.png" alt="">
+
+
+     <div class="sticker sticker-1">
+        <div class="sticker-container">
+            <div class="sticker-wrapper">
+                <div class="sticker-clip">
+                    <div class="sticker-front">
+                        <img src="./ignoredFiles/designPatch1.png" alt="">
+                    </div>
+                    <div class="sticker-back"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--
+        <img src="./ignoredFiles/designPatch1.png" alt="">
+        <br>
+        <img src="./ignoredFiles/designPatch2.png" alt="">
+        <br>
+        <img src="./ignoredFiles/designPatch3.png" alt="">
+        <br>
+        <img src="./ignoredFiles/designPatch4.png" alt="">
+        <br>
+        <img src="./ignoredFiles/designPatch5.png" alt="">
+        <br>
+        <img src="./ignoredFiles/designPatch6.png" alt="">
+        <br>
+        <img src="./ignoredFiles/designPatch7.png" alt="">
+        <br>
+        <img src="./ignoredFiles/designPatch8.png" alt="">
+        <br>
+        <img src="./ignoredFiles/designPatch9.png" alt="">
+        <br>
+        <img src="./ignoredFiles/designPatch10.png" alt="">
+        <br>
+    -->
+</body>
 </html>
